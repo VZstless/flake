@@ -7,6 +7,7 @@
     aerc
     alsa-utils
     android-tools
+    ayugram-desktop
     bat
     binsider
     bird2
@@ -36,7 +37,6 @@
     pinentry-all
     wget
     ripgrep
-    telegram-desktop
     tinyxxd
     tokei
     tor-browser
