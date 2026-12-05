@@ -29,7 +29,6 @@
     kitty
     lsof
     moonlight-qt
-    nixd
     nix-output-monitor
     nvtopPackages.intel
     obs-studio

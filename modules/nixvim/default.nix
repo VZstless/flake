@@ -67,6 +67,11 @@
       quicker.enable = true;
 
       lsp = {
+        servers.rust_analyzer = {
+          enable = true;
+          installCargo = true;
+          installRustc = true;
+        };
         servers.nixd = {
           enable = true;
           settings = {
