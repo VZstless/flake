@@ -30,7 +30,7 @@
     lsof
     moonlight-qt
     nix-output-monitor
-    nvtopPackages.intel
+    nvtop
     obs-studio
     pciutils
     pinentry-all
