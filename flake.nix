@@ -47,6 +47,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # personal NUR repo (provides nixosModules.openuuyc)
+    nur-repo = {
+      url = "github:VZstless/NUR-repo";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # treefmt is using for formatting this flake
     treefmt-nix = {
       url = "github:numtide/treefmt-nix";
@@ -55,7 +61,13 @@
   };
 
   outputs =
-    inputs@{ self, nixpkgs, ... }:
+    inputs@{
+      self,
+      nixpkgs,
+      nur,
+      nur-repo,
+      ...
+    }:
 
     let
       lib = nixpkgs.lib;
@@ -93,6 +105,11 @@
               inputs.nixd.overlays.default
               inputs.nur.overlays.default
             ];
+          }
+          nur-repo.nixosModules.openuuyc
+          {
+            services.openuuyc.enable = true;
+            services.openuuyc.vkms.enable = true;
           }
           {
             nix.settings.trusted-users = [ "vzstless" ];

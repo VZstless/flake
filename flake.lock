@@ -430,16 +430,36 @@
         ]
       },
       "locked": {
-        "lastModified": 1796690654,
-        "narHash": "sha256-hBVfxYxCo7P2yDAdSBcFrEORFd9qZXGcihzn3W/VRlA=",
+        "lastModified": 1796700624,
+        "narHash": "sha256-EEg0RIDDIYyfYTYV/4MgRLemCSOiR7DzNKvSDTTZwEY=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "139f6ba54f3c44a70e0ca55d66a248a59a8cb7ab",
+        "rev": "325dcbe621af8f3d84cd7361b3c48530779ed1c9",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
         "repo": "NUR",
+        "type": "github"
+      }
+    },
+    "nur-repo": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796699266,
+        "narHash": "sha256-fWrlwQgkvmhsb/iGPXS7wmOcuNMCCmOKHoUDncCTCMM=",
+        "owner": "VZstless",
+        "repo": "NUR-repo",
+        "rev": "d65f0aa556d314867cbce485d51663b51902e696",
+        "type": "github"
+      },
+      "original": {
+        "owner": "VZstless",
+        "repo": "NUR-repo",
         "type": "github"
       }
     },
@@ -454,6 +474,7 @@
         "nixvim": "nixvim",
         "noctalia": "noctalia",
         "nur": "nur",
+        "nur-repo": "nur-repo",
         "treefmt-nix": "treefmt-nix_2"
       }
     },
