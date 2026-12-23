@@ -45,6 +45,7 @@
     util-linux
     vlc
     weechat
+    whistle
     wireguard-tools
     xonsh
   ];
